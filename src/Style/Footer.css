@@ -1,0 +1,65 @@
+.footer-section{
+   height: 80vh;
+   background-color: #E69DB8;
+}
+.footer-container{
+ 
+   display: flex;
+   justify-content: space-between;
+   padding: 15px 70px;
+}
+
+.footer-items p{
+    margin-bottom: 30px;
+    font-weight: 500;
+    font-size:16px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    letter-spacing: 1.2px;
+}
+.footer-link{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+.footer-link span{
+    letter-spacing: 1.05px;
+
+}
+.footer-info{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+.footer-info span{
+     letter-spacing: 1.05px;
+}
+.footer-mission{
+    width: 35vw;
+    line-height: 1.8;
+}
+.footer-mission span{
+    letter-spacing: 1.02px;
+}
+.footer-email{
+    text-align: center;
+}
+.footer-email p{
+    font-size: 20px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    letter-spacing: 1px;
+}
+.footer-email input{
+    width: 26vw;
+    padding: 15px 10px;
+    border: 1px solid black;
+    background-color: #E69DB8;
+   
+}
+.footer-copyright {
+   padding: 10px 10px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  color: #555;
+  font-size: 14px;
+  margin-top:40px; 
+}

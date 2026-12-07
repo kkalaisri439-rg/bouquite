@@ -1,0 +1,134 @@
+.sale-container {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 48px 24px;
+
+  background-color: #fff3f4;
+}
+
+
+.sale-section {
+  max-width: 850px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.sale-title {
+  margin: 0 0 14px;
+  color: #750a27;
+  font-size: 28px;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.sale-para {
+  margin: 0 0 12px;
+  color: #55444a;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  letter-spacing: 0.2px;
+}
+
+.sale-content {
+  margin: 0;
+  color: #750a27;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.newsale-container {
+  width: min(100%, 1150px);
+  margin: 44px auto 0;
+}
+
+.newsale-title {
+  margin: 0 0 22px;
+  color: #750a27;
+  font-size: 28px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.newsale-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+.newsale-items > div {
+  min-width: 0;
+  overflow: hidden;
+  background-color: #fff;
+  border: 1px solid rgba(117, 10, 39, 0.1);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(67, 24, 39, 0.08);
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+
+.newsale-items > div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 26px rgba(67, 24, 39, 0.14);
+}
+
+.newsale-img {
+  display: block;
+  width: 390px;
+  height: 380px;
+  object-fit: cover;
+}
+
+.newsale-para {
+  padding: 16px;
+}
+
+.newsale-p {
+  margin: 0 0 10px;
+  color: #750a27;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.7px;
+}
+
+.newsale-price {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #3c3033;
+  font-size: 16px;
+}
+
+.currency-symbol {
+  letter-spacing: 0.5px;
+}
+
+.price-amount {
+  color: #81777a;
+  text-decoration: line-through;
+}
+
+.newsale-button {
+  margin-top: 16px;
+}
+
+.newsale-but {
+  width: 100%;
+  padding: 10px 12px;
+  color: #fff;
+  background-color: #750a27;
+  border: 1px solid #750a27;
+  border-radius: 5px;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: color 180ms ease, background-color 180ms ease;
+}
+
+.newsale-but:hover {
+  color: #750a27;
+  background-color: #fff;
+}
+
+

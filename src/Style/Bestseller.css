@@ -1,0 +1,188 @@
+.bestseller-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1px 24px 56px;
+  background-color: #fff3f4;
+}
+
+
+
+.bestseller-title {
+  margin: 30px 0 0;
+  color: #750a27;
+  text-align: center;
+  letter-spacing: 1px;
+  font-size: 28px;
+}
+
+.bestseller-button {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.lehenga-button,
+.sarees-button,
+.kurthis-button,
+.choils-button,
+.gowns-button {
+  padding: 9px 16px;
+  color: #750a27;
+  background-color: white;
+  border: 1px solid #750a27;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.lehenga-button:hover,
+.sarees-button:hover,
+.kurthis-button:hover,
+.choils-button:hover,
+.gowns-button:hover {
+  color: white;
+  background-color: #750a27;
+}
+
+
+
+.lehengas-title,
+.saree-title,
+.kurthis-title,
+.cholis-title,
+.gowns-title {
+  margin: 28px 0 16px;
+  color: #750a27;
+  text-align: left;
+  font-size: 28px;
+
+  letter-spacing: 1.2px;
+}
+
+.bestsellerlehengas-container,
+.bestsellersarees-container,
+.bestsellerkurthis-container,
+.bestsellercholis-container,
+.bestsellergown-container {
+  display: grid;
+  
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+
+  margin: 0 auto;
+}
+
+.bestsellerlehengas-items,
+.bestsellersaree-items,
+.bestsellerkurthis-items,
+.bestseller-items,
+.bestsellergown-items {
+  min-width: 0;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid rgba(117, 10, 39, 0.08);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(67, 24, 39, 0.08);
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+
+.bestsellerlehengas-items:hover,
+.bestsellersaree-items:hover,
+.bestsellerkurthis-items:hover,
+.bestseller-items:hover,
+.bestsellergown-items:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 26px rgba(67, 24, 39, 0.14);
+}
+
+.bestsellerlehengas-items > div:first-child,
+.bestsellersaree-items > div:first-child,
+.bestsellerkurthis-items > div:first-child,
+.bestseller-items > div:first-child,
+.bestsellergown-items > div:first-child {
+  overflow: hidden;
+}
+
+.img {
+  display: block;
+  width: 300px;
+  height: 390px;
+  object-fit: cover;
+  transition: transform 300ms ease;
+}
+
+.bestsellerlehengas-items:hover .img,
+.bestsellersaree-items:hover .img,
+.bestsellerkurthis-items:hover .img,
+.bestseller-items:hover .img,
+.bestsellergown-items:hover .img {
+  transform: scale(1.04);
+}
+
+.para,
+.para1 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 16px;
+}
+
+.para p,
+.para1 p {
+  margin: 0;
+  color: #3c3033;
+  letter-spacing: 0.5px;
+}
+
+.para p:first-child,
+.para1 p:first-child {
+  color: #750a27;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.choose-but {
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px 12px;
+  color: white;
+  background-color: #750a27;
+  border: 1px solid #750a27;
+  border-radius: 5px;
+  font-size: 13px;
+  letter-spacing: 0.4px;
+  cursor: pointer;
+  transition: color 180ms ease, background-color 180ms ease;
+}
+
+.choose-but:hover {
+  color: #750a27;
+  background-color: white;
+}
+
+.view-button {
+  margin-top: 32px;
+}
+
+.view-but {
+  margin-top: 0;
+  padding: 10px 20px;
+  color: white;
+  background-color: #750a27;
+  border: 1px solid #750a27;
+
+  font-size: 15px;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+}
+
+
+
+
